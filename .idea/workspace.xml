@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ecee8678-6bb5-4c42-98a2-4368955356fb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Java8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CodeforAddValue/Add.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CodeforAddValue/AddImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CodeforAddValue/AnnonymsClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CodeforAddValue/Lambda.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/CodeforAddValue/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/FunctionalInterface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/AbstractInnerClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/IMethodArgument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/IParent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/MainMethodArgument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/ParentClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/annonymsInnerClassUsingConcreteClass/SupportClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/createUtilitywithstaticandnonsttaic/IStringUtilImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/createUtilitywithstaticandnonsttaic/IstringUtill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/createUtilitywithstaticandnonsttaic/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cretaereusableutilityInjava8/IUtilString8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cretaereusableutilityInjava8/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day22methodsInFUnctionInterface/AndThenCompose.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day23PredicateFunctionalInterface/Eligiblity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day23PredicateFunctionalInterface/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day24PredicateChaningMethods/PredicateChaining.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day25Predicatemethods/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day25Predicatemethods/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day26ConsumerFunctionalInterface/ConsumerExaple.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day27foreachfunction/ForEachFun.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day28supplierexample/SupplierExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day29SuppplierExample2/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/day29SuppplierExample2/SupplierFuncrional.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodWithMultipleInheritence/Child.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodWithMultipleInheritence/Iparent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodWithMultipleInheritence/Istep.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodsinFunctionalInterface/Chrome.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodsinFunctionalInterface/FireFox.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodsinFunctionalInterface/IBrowser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/defaultMethodsinFunctionalInterface/Safari.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/functionalInterface/FunctionalInterfaceStructure.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/functionalInterfacewithInheritence/IParent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/functionalInterfacewithInheritence/Ichild.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inbuildFunction/Function1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inbuildFunction/FunctionImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inbuildFunction/MoneyConv.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inbuildFunction/Runnner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lamdaExpressionHandson/AnnonymsCar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lamdaExpressionHandson/Benz.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lamdaExpressionHandson/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lamdaExpressionHandson/Carrunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lamdaExpressionHandson/LambdaExpressio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/staticmethodExample/Benz.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/staticmethodExample/Icar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/stringType/AnsImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/stringType/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/stringType/StringType.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2zV1SznYm86iGR8GBB4U0eHmcQP" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AndThenCompose.executor": "Run",
+    "Application.AnnonymsCar.executor": "Run",
+    "Application.AnnonymsClass.executor": "Run",
+    "Application.Benz.executor": "Run",
+    "Application.Carrunner.executor": "Run",
+    "Application.Child.executor": "Run",
+    "Application.Chrome.executor": "Run",
+    "Application.ConsumerExaple.executor": "Run",
+    "Application.FireFox.executor": "Run",
+    "Application.ForEachFun.executor": "Run",
+    "Application.Lambda.executor": "Run",
+    "Application.LambdaExpressio.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MainMethodArgument.executor": "Run",
+    "Application.PredicateChaining.executor": "Run",
+    "Application.Runner.executor": "Run",
+    "Application.Runnner.executor": "Run",
+    "Application.SupplierExample.executor": "Run",
+    "Application.SupplierFuncrional.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "/Users/delbind/Documents/Java8inDepth/Java8/src/Main.java"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ecee8678-6bb5-4c42-98a2-4368955356fb" name="Changes" comment="" />
+      <created>1751801431130</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1751801431130</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" log-message="true" suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/src/day25Predicatemethods/Student.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
